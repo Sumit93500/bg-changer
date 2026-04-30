@@ -4,6 +4,12 @@ A simple and interactive React application that allows users to change the backg
 
 ---
 
+🚀 Live Demo
+
+https://bg-changer-0p4h.onrender.com
+
+---
+
 ## 📌 Features
 
 * 🎯 Change background color instantly
